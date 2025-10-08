@@ -13,7 +13,7 @@ setup(
     long_description_content_type="text/markdown",
     keywords = ["proteomics", "downstream analysis", "data analysis", "data visualization", "mass spectrometry"],
     version="0.1.3",
-    url="https://github.com/tanyasmith/proteomics-downstream-anlaysis",
+    url="https://github.com/tanyasmithtrain/proteomics-downstream-anlaysis",
     packages=find_packages(include=["repos","proteomics_downstream_analysis", "proteomics_downstream_analysis.*"]),
     python_requires=">=3.6.1",
     install_requires=[
